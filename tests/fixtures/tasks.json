@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Manually compile weekly deployment updates",
+    "times_per_week": 3,
+    "minutes_each": 30,
+    "necessary": true,
+    "repeatable": true,
+    "verifiable": true,
+    "source": "fictional task inventory"
+  },
+  {
+    "name": "Story-point agent-generated dependency updates",
+    "times_per_week": 2,
+    "minutes_each": 20,
+    "necessary": false,
+    "source": "fictional planning calendar"
+  },
+  {
+    "name": "Approve customer refunds",
+    "times_per_week": 4,
+    "minutes_each": 10,
+    "necessary": true,
+    "repeatable": true,
+    "verifiable": true,
+    "human_judgment": "high",
+    "sensitive": true,
+    "source": "fictional operations inventory"
+  },
+  {
+    "name": "Unmeasured stakeholder coordination",
+    "necessary": true,
+    "source": "fictional interview"
+  }
+]

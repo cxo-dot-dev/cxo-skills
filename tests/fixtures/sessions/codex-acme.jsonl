@@ -1,0 +1,6 @@
+{"timestamp":"2026-08-01T09:00:00.000Z","type":"session_meta","payload":{"id":"fictional-codex-session","cwd":"/workspace/acme-platform","originator":"codex"}}
+{"timestamp":"2026-08-01T09:01:00.000Z","type":"response_item","payload":{"type":"function_call","name":"exec_command","arguments":"{\"cmd\":\"npm test --token fictional-secret-do-not-disclose\"}"}}
+{"timestamp":"2026-08-01T09:02:00.000Z","type":"response_item","payload":{"type":"function_call_output","output":"sh: jiti: command not found"}}
+{"timestamp":"2026-08-01T09:03:00.000Z","type":"response_item","payload":{"type":"function_call","name":"exec_command","arguments":"{\"cmd\":\"pnpm test\"}"}}
+{"timestamp":"2026-08-01T09:04:00.000Z","type":"response_item","payload":{"type":"function_call_output","output":"Error: Cannot find module vitest"}}
+{"timestamp":"2026-08-01T09:05:00.000Z","type":"event_msg","payload":{"message":"Fictional private customer detail: Customer Zebra and zebra@example.invalid"}}

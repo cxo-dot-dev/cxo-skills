@@ -1,0 +1,39 @@
+[
+  {
+    "name": "Generate a verified deployment changelog",
+    "owner": "platform",
+    "necessary": true,
+    "repeatable": true,
+    "context_available": true,
+    "access_available": true,
+    "verifiable": true,
+    "source": "fictional delivery review"
+  },
+  {
+    "name": "Draft a sensitive customer escalation response",
+    "owner": "support",
+    "necessary": true,
+    "repeatable": true,
+    "context_available": true,
+    "access_available": true,
+    "verifiable": true,
+    "human_judgment": "high",
+    "source": "fictional support review"
+  },
+  {
+    "name": "Maintain a duplicate release spreadsheet",
+    "owner": "operations",
+    "necessary": false,
+    "source": "fictional workflow interview"
+  },
+  {
+    "name": "Update an unavailable external system",
+    "owner": "engineering",
+    "necessary": true,
+    "repeatable": true,
+    "context_available": true,
+    "access_available": false,
+    "verifiable": true,
+    "source": "fictional integration inventory"
+  }
+]

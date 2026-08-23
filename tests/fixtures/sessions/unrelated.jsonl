@@ -1,0 +1,2 @@
+{"timestamp":"2026-08-02T11:00:00.000Z","type":"session_meta","payload":{"id":"fictional-unrelated-session","cwd":"/workspace/another-repository"}}
+{"timestamp":"2026-08-02T11:01:00.000Z","type":"response_item","payload":{"type":"function_call_output","output":"command not found: unrelated-private-command"}}

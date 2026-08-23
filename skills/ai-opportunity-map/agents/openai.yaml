@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Opportunity Map"
+  short_description: "Classify workflows by realistic AI leverage"
+  default_prompt: "Use $ai-opportunity-map to classify actual workflows and prioritize the next concrete experiment."

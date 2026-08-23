@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anti To-Do List"
+  short_description: "Identify recurring work to automate or eliminate"
+  default_prompt: "Use $anti-todo-list to identify which recurring tasks should stop consuming human attention."

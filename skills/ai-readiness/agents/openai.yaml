@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Readiness"
+  short_description: "Assess observable adoption and organizational blockers"
+  default_prompt: "Use $ai-readiness to summarize observable AI adoption, blockers, and missing evidence."

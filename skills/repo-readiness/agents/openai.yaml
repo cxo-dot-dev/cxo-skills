@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repository Readiness"
+  short_description: "Inspect real repository context and feedback loops"
+  default_prompt: "Use $repo-readiness to inspect this repository and prioritize evidence-backed improvements."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verification Loop"
+  short_description: "Find executable proof for requested behavior"
+  default_prompt: "Use $verification-loop to discover and run the checks that prove this change works."

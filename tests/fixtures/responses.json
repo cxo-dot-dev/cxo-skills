@@ -1,0 +1,31 @@
+[
+  {
+    "role": "engineering",
+    "frequency": "most_workdays",
+    "blockers": ["slow_tests", "missing_access"],
+    "workflows": ["debugging", "writing_tests"]
+  },
+  {
+    "role": "engineering",
+    "frequency": "most_workdays",
+    "blockers": ["slow_tests"],
+    "workflows": ["debugging", "code_review"]
+  },
+  {
+    "role": "product",
+    "frequency": "a_few_times_a_week",
+    "blockers": ["missing_access"],
+    "workflows": ["research_synthesis"]
+  },
+  {
+    "role": "design",
+    "frequency": "never",
+    "blockers": ["unclear_policy"],
+    "workflows": []
+  },
+  {
+    "role": "leadership",
+    "blockers": [],
+    "workflows": []
+  }
+]

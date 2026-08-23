@@ -1,0 +1,7 @@
+[
+  { "path": "apps/web/src/auth/session.ts" },
+  { "path": "apps/web/src/billing/invoices.ts" },
+  { "path": "prisma/migrations/20260801_add_status/migration.sql" },
+  { "path": ".github/workflows/deploy.yml" },
+  { "path": "apps/web/src/components/profile-card.tsx" }
+]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pull Request Risk Review"
+  short_description: "Classify changed paths and required review evidence"
+  default_prompt: "Use $pr-risk-review to identify this pull request's actual risk surfaces and verification needs."

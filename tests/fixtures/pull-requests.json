@@ -1,0 +1,35 @@
+[
+  {
+    "number": 101,
+    "title": "Update fictional account settings",
+    "createdAt": "2026-08-01T00:00:00.000Z",
+    "mergedAt": "2026-08-02T00:00:00.000Z",
+    "reviews": [
+      { "submittedAt": "2026-08-01T06:00:00.000Z", "author": { "login": "alex" } }
+    ],
+    "statusCheckRollup": [
+      { "name": "Frontend tests", "conclusion": "FAILURE" }
+    ]
+  },
+  {
+    "number": 102,
+    "title": "Improve fictional dashboard",
+    "createdAt": "2026-08-02T00:00:00.000Z",
+    "mergedAt": "2026-08-03T12:00:00.000Z",
+    "reviews": [
+      { "submittedAt": "2026-08-02T18:00:00.000Z", "author": { "login": "alex" } },
+      { "submittedAt": "2026-08-02T20:00:00.000Z", "author": { "login": "taylor" } }
+    ],
+    "statusCheckRollup": [
+      { "name": "Frontend tests", "conclusion": "FAILURE" },
+      { "name": "Types", "conclusion": "SUCCESS" }
+    ]
+  },
+  {
+    "number": 103,
+    "title": "Investigate an unreviewed change",
+    "createdAt": "2026-08-03T00:00:00.000Z",
+    "reviews": [],
+    "statusCheckRollup": []
+  }
+]

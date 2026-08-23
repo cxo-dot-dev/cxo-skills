@@ -1,0 +1,3 @@
+{"timestamp":"2026-08-02T10:00:00.000Z","type":"assistant","cwd":"/workspace/acme-platform/apps/web","message":{"content":[{"type":"tool_use","name":"Bash","input":{"command":"pnpm lint --token fictional-secret-do-not-disclose"}}],"usage":{"input_tokens":120,"output_tokens":40}}}
+{"timestamp":"2026-08-02T10:01:00.000Z","type":"user","message":{"content":[{"type":"tool_result","is_error":true,"content":"Permission denied: workspace policy"}]}}
+{"timestamp":"2026-08-02T10:02:00.000Z","type":"assistant","message":{"content":[{"type":"text","text":"Do not expose fictional-customer-name or zebra@example.invalid."}]}}

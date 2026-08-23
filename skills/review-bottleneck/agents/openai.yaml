@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Bottleneck"
+  short_description: "Analyze pull request review and CI waiting time"
+  default_prompt: "Use $review-bottleneck to identify where pull requests are actually waiting or failing."
